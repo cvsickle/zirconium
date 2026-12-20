@@ -11,11 +11,11 @@ modules:
       packages:
         # ffmpeg (full)
         - ffmpeg
-        # GStreamer core
-        - gstreamer1
-        - gstreamer1-plugins-base
-        - gstreamer1-plugins-good
-        - gstreamer1-plugins-good-extras
+        # GStreamer core (pinned to x86_64 so dnf doesn't pull i686 copies)
+        - gstreamer1.x86_64
+        - gstreamer1-plugins-base.x86_64
+        - gstreamer1-plugins-good.x86_64
+        - gstreamer1-plugins-good-extras.x86_64
         - gstreamer1-plugins-bad-free
         - gstreamer1-plugins-bad-free-extras
         - gstreamer1-plugin-openh264

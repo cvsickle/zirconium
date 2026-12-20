@@ -1,0 +1,3 @@
+# Grants the logged-in user access to Google (18d1) USB devices, including
+# Pixels in fastboot and adb modes. Keeps the installer working without root.
+SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", TAG+="uaccess"
