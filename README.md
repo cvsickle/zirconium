@@ -126,7 +126,7 @@ cosign verify --key cosign.pub ghcr.io/cvsickle/zirconium
 
 - GitHub - [https://github.com/cvsickle/zirconium](https://github.com/cvsickle/zirconium)
 - Codeberg - [https://codeberg.org/cvsickle/zirconium](https://codeberg.org/cvsickle/zirconium)
-- Forgejo (Mirror) - [https://git.cvsickle.com/cvsickle/zirconium](https://git.cvsickle.com/cvsickle/zirconium)
+- Forgejo (Mirror) - [https://git.cvsickle.dev/cvsickle/zirconium](https://git.cvsickle.dev/cvsickle/zirconium)
 
 ## Other custom OS images
 
