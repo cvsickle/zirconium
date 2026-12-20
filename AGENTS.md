@@ -6,7 +6,7 @@ You are to assist in development and diagnostics for this Fedora Bootc repositor
 
 ## Target system
 
-- The host is a Fedora-based immutable OS built as a bootc image with Bluebuild, based on upstream Bazzite-DX. Use Fedora package names and `recipes/` changes, not Ubuntu or Debian commands.
+- The host is a Fedora-based immutable OS built as a bootc image with Bluebuild, based on upstream Zirconium. Use Fedora package names and `recipes/` changes, not Ubuntu or Debian commands.
 - Packages for the image go in `recipes/`. Files for the image go in `files/system/`, which is copied to `/`.
 - Don't use `dnf install`, `apt`, or `sudo` changes as a fix. Those don't persist in an image build.
 - When I ask what to add to the image, I mean a recipe or file change in this repo, not host commands.
